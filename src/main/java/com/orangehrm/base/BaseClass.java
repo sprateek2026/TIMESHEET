@@ -34,7 +34,7 @@ public class BaseClass {
 	protected static Properties prop;
 	// protected static WebDriver driver;
 	// private static ActionDriver actionDriver;
-	//I am testing CI CD Piepline for testing framework
+	//I am testing CI CD Piepline for testing framework test
 
 	private static ThreadLocal<WebDriver> driver = new ThreadLocal<>();
 	private static ThreadLocal<ActionDriver> actionDriver = new ThreadLocal<>();
